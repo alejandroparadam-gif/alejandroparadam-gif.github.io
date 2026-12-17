@@ -11,33 +11,49 @@
   <link rel="icon" type="image/png" href="../images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="site-title" href="../">Alejandro Parada-Mayorga</a>
-      <nav class="site-nav" aria-label="Main">
-        <ul>
-        <li><a href="../">Home</a></li>
-        <li><a href="../research/">Research</a></li>
-        <li><a href="../asp-lab/">ASP Lab</a></li>
-        <li><a href="../papers/">Publications</a></li>
-        <li><a href="../talks/">Talks</a></li>
-        <li><a href="../teaching/">Teaching</a></li>
-        <li><a href="../news/" aria-current="page">News</a></li>
-        <li><a href="../contact/">Contact</a></li>
-        </ul>
-      </nav>
+
+  <aside class="sidebar">
+    <a href="../"><img class="avatar" src="../images/profile.jpg" alt="Alejandro Parada-Mayorga"></a>
+    <div class="icons">
+      <a href="https://scholar.google.com/citations?user=2YEBBxUAAAAJ" title="Google Scholar" aria-label="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg></a>
+      <a href="https://www.researchgate.net/profile/Alejandro-Parada-Mayorga" title="ResearchGate" aria-label="ResearchGate"><span class="rg">R<sup>G</sup></span></a>
+      <a href="https://www.youtube.com/@alejandroparada-mayorga4077" title="YouTube" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg></a>
+      <a href="../files/CV.pdf" title="Curriculum Vitae" aria-label="Curriculum Vitae"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></a>
+      <a href="../contact/" title="Contact" aria-label="Contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
     </div>
-  </header>
+    <div class="side-text">
+      <p class="side-name"><a href="../">Alejandro Parada-Mayorga</a></p>
+      <p class="side-role">Assistant Professor<br>Electrical Engineering<br>University of Colorado Denver</p>
+    </div>
+    <nav class="side-nav" aria-label="Main">
+      <ul>
+          <li><a href="../">Home</a></li>
+          <li><a href="../research/">Research</a></li>
+          <li><a href="../asp-lab/">ASP Lab</a></li>
+          <li><a href="../papers/">Publications</a></li>
+          <li><a href="../talks/">Talks</a></li>
+          <li><a href="../teaching/">Teaching</a></li>
+          <li><a href="../news/" aria-current="page">News</a></li>
+          <li><a href="../contact/">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="side-foot">
+      Director, <a href="../asp-lab/">Abstract Signal Processing Lab</a><br>
+      1200 Larimer St, Denver, CO 80204<br>
+      <a href="../files/CV.pdf">Curriculum Vitae</a>
+    </div>
+  </aside>
 
-  <main id="content">
+  <div class="content">
+    <main id="content">
 
-    <h1 class="page-title">News</h1>
-    <ul class="item-list">
+    <h1>News</h1>
+    <ul class="news">
       <li><strong>The ASP Lab receives a new grant.</strong> <em>Award N0001426C1308:</em> Office of Naval Research (prime: University of Kentucky), <em>Automated Tools for Naval Engineering</em>. Co-PI on the CU Denver subaward (PI: S. Gedney), $4,153,800, 2026&ndash;2029.</li>
       <li>The ASP Lab congratulates Tharon Stewart on the successful defense of his Master&rsquo;s thesis, <em>Robust Design Against Signal Domain Deformations in Large Scale Graphon Signal Processing</em>.</li>
       <li>The ASP Lab welcomes Prayush Bhattarai and Evan Loi (Cherokee Trail High School), who will be interns in the summer of 2026.</li>
@@ -89,21 +105,10 @@
       <li>Presentation at <strong>EUSIPCO 2020</strong>, &ldquo;Graphon Pooling in Graph Neural Networks&rdquo; [<a href="https://www.youtube.com/watch?v=zWxqoEshyUM&amp;t=25s">video</a>].</li>
     </ul>
 
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div>
-        Department of Electrical Engineering, University of Colorado Denver<br>
-        <a href="https://www.google.com/maps/place/1200+Larimer+St,+Denver,+CO+80204/@39.7451902,-105.0043239,17z">1200 Larimer St, Denver, CO 80204</a>
-      </div>
-      <div class="footer-links">
-        <a href="https://scholar.google.com/citations?user=2YEBBxUAAAAJ">Google Scholar</a>
-        <a href="https://www.researchgate.net/profile/Alejandro-Parada-Mayorga">ResearchGate</a>
-        <a href="https://www.youtube.com/@alejandroparada-mayorga4077">YouTube</a>
-        <a href="../files/CV.pdf">CV</a>
-      </div>
-    </div>
-  </footer>
+    </main>
+    <footer class="site-footer">
+      &copy; Alejandro Parada-Mayorga &middot; Department of Electrical Engineering, University of Colorado Denver
+    </footer>
+  </div>
 </body>
 </html>
