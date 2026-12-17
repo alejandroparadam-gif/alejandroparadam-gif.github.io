@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Alejandro Parada-Mayorga</title>
+  <meta name="description" content="Research themes: graphon signal processing, algebraic foundations of neural networks, optimal sampling on graphs, and compressive spectral imaging.">
+  <meta property="og:title" content="Research | Alejandro Parada-Mayorga">
+  <meta property="og:description" content="Research themes: graphon signal processing, algebraic foundations of neural networks, optimal sampling on graphs, and compressive spectral imaging.">
+  <meta property="og:image" content="../images/profile.jpg">
+  <link rel="icon" type="image/png" href="../images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <aside class="sidebar">
+    <a href="../"><img class="avatar" src="../images/profile.jpg" alt="Alejandro Parada-Mayorga"></a>
+    <div class="icons">
+      <a href="https://scholar.google.com/citations?user=2YEBBxUAAAAJ" title="Google Scholar" aria-label="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg></a>
+      <a href="https://www.researchgate.net/profile/Alejandro-Parada-Mayorga" title="ResearchGate" aria-label="ResearchGate"><span class="rg">R<sup>G</sup></span></a>
+      <a href="https://www.youtube.com/@alejandroparada-mayorga4077" title="YouTube" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg></a>
+      <a href="../files/CV.pdf" title="Curriculum Vitae" aria-label="Curriculum Vitae"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11zM8 12h8v2H8v-2zm0 4h8v2H8v-2z"/></svg></a>
+      <a href="../contact/" title="Contact" aria-label="Contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
+    </div>
+    <div class="side-text">
+      <p class="side-name"><a href="../">Alejandro Parada-Mayorga</a></p>
+      <p class="side-role">Assistant Professor<br>Electrical Engineering<br>University of Colorado Denver</p>
+    </div>
+    <nav class="side-nav" aria-label="Main">
+      <ul>
+          <li><a href="../">Home</a></li>
+          <li><a href="../research/" aria-current="page">Research</a></li>
+          <li><a href="../asp-lab/">ASP Lab</a></li>
+          <li><a href="../papers/">Publications</a></li>
+          <li><a href="../talks/">Talks</a></li>
+          <li><a href="../teaching/">Teaching</a></li>
+          <li><a href="../news/">News</a></li>
+          <li><a href="../contact/">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="side-foot">
+      Director, <a href="../asp-lab/">Abstract Signal Processing Lab</a><br>
+      1200 Larimer St, Denver, CO 80204<br>
+      <a href="../files/CV.pdf">Curriculum Vitae</a>
+    </div>
+  </aside>
+
+  <div class="content">
+    <main id="content">
+
+    <h1>Research</h1>
+    <p>My research program develops mathematical foundations for information processing systems that work across diverse domains&mdash;from discrete networks to continuous manifolds. The unifying theme is the discovery and exploitation of algebraic structure to build principled, explainable, and transferable learning architectures with provable guarantees.</p>
+    <p>This page organizes my research into four interconnected themes. Each builds on fundamental mathematical insights to address both theoretical questions and practical applications in machine learning, signal processing, and networked systems.</p>
+
+    <h2>I. Graphon Signal Processing &amp; Scalable Network Analysis</h2>
+    <p class="core-q"><strong>Core question:</strong> How can we design algorithms that work reliably as networks grow from hundreds to millions of nodes?</p>
+    <p>Networks pervade modern systems&mdash;power grids, social media, transportation infrastructure, recommendation platforms. A fundamental challenge is that algorithms designed for small networks often fail or require complete redesign when applied at scale. Graphon signal processing solves this by working with the continuum limit of large graphs, enabling analysis and design of truly scalable algorithms.</p>
+    <h3>Key contributions</h3>
+    <p class="contrib"><strong>Graphon Pooling</strong> (<a href="https://ieeexplore.ieee.org/abstract/document/10261234">IEEE TSP 2023</a>): I developed the first mathematically rigorous pooling operators for graph neural networks that preserve signal structure as network size changes. This provides theoretical guarantees that GNN architectures trained on small graphs transfer to large-scale deployments&mdash;critical for applications from drug discovery to social network analysis.</p>
+    <p class="contrib"><strong>Sampling and Uniqueness Theory</strong> (<a href="https://arxiv.org/abs/2401.06279">IEEE TSP 2024</a>): Established fundamental limits on sampling graphon signals, analogous to the Nyquist&ndash;Shannon theorem for classical signals. These results determine the minimum information needed to reconstruct signals on large networks and guide optimal sensor placement in networked systems.</p>
+    <p class="contrib"><strong>Stability of Aggregation GNNs</strong> (<a href="https://ieeexplore.ieee.org/document/10354426">IEEE TSIPN 2023</a>): Proved that graph neural networks based on aggregation are stable to graph perturbations when operating in the graphon regime. This theoretical guarantee explains why GNNs generalize across different network instances in practice.</p>
+    <h3>Representative publications</h3>
+    <ul>
+      <li>A. Parada-Mayorga and A. Ribeiro, &ldquo;Sampling and Uniqueness Sets in Graphon Signal Processing,&rdquo; <em>IEEE TSP</em>, 2024.</li>
+      <li>A. Parada-Mayorga, Z. Wang, and A. Ribeiro, &ldquo;Graphon Pooling for Reducing Dimensionality of Signals and Convolutional Operators on Graphs,&rdquo; <em>IEEE TSP</em>, 2023.</li>
+      <li>A. Parada-Mayorga, Z. Wang, F. Gama and A. Ribeiro, &ldquo;Stability of Aggregation Graph Neural Networks,&rdquo; <em>IEEE TSIPN</em>, 2023.</li>
+      <li>A. Parada-Mayorga, L. Ruiz and A. Ribeiro, &ldquo;Graphon Pooling in Graph Neural Networks,&rdquo; <em>EUSIPCO</em>, 2020.</li>
+    </ul>
+
+    <h2>II. Algebraic Foundations of Neural Network Architectures</h2>
+    <p class="core-q"><strong>Core question:</strong> What fundamental properties make convolutional neural networks successful, and how can we extend these principles beyond traditional grid-structured data?</p>
+    <p>Convolutional neural networks dominate modern machine learning, yet their success has primarily been empirical. My work provides rigorous mathematical foundations by treating CNNs as representations of algebraic structures, revealing universal principles that apply across domains and enabling principled design of architectures for non-Euclidean data.</p>
+    <h3>Key contributions</h3>
+    <p class="contrib"><strong>Stability Theory for Algebraic Neural Networks</strong> (<a href="https://arxiv.org/abs/2009.01433">IEEE TSP 2021</a>): Proved that neural networks built from algebraic convolutions are stable to small deformations of the input domain. This explains why CNNs trained on clean images still work on slightly distorted versions and provides design principles for robust architectures. This work has been presented at venues from CERN to Yale to multiple university seminars.</p>
+    <p class="contrib"><strong>RKHS Convolutional Filtering</strong> (<a href="https://arxiv.org/abs/2411.01341">IEEE TSP 2024</a>): Extended convolutional filtering to reproducing kernel Hilbert space (RKHS) algebras, enabling continuous-domain signal processing. This framework unifies discrete and continuous convolution while providing approximation guarantees&mdash;critical for applications like point cloud analysis and robotic perception.</p>
+    <p class="contrib"><strong>Lie Group Algebra Filters</strong> (<a href="https://arxiv.org/abs/2305.04431">IEEE TSP 2024</a>): Developed convolutional architectures on Lie groups, the mathematical structures describing continuous symmetries. This enables neural networks that respect physical symmetries in applications from molecular dynamics to robotics, improving both sample efficiency and generalization.</p>
+    <p class="contrib"><strong>Non-Commutative Algebraic Convolutions</strong> (<a href="https://ieeexplore.ieee.org/document/10183724">IEEE TSP 2023</a>): Classical signal processing assumes operations commute (order doesn&rsquo;t matter). I removed this restriction, enabling signal processing on directed networks, temporal graphs, and other structures where order is meaningful. This opens new applications in analyzing information flow and causal relationships in networks.</p>
+    <h3>Evolution of ideas</h3>
+    <p>This line of work represents a systematic progression through increasingly general algebraic structures:</p>
+    <ul>
+      <li>Commutative algebras (traditional graphs) &rarr; non-commutative algebras (directed/temporal networks)</li>
+      <li>Discrete algebras &rarr; continuous RKHS algebras</li>
+      <li>Specific symmetry groups &rarr; general Lie group algebras</li>
+    </ul>
+    <p>Each step reveals deeper universality in how convolution and filtering operate across domains.</p>
+    <h3>Impact &amp; applications</h3>
+    <p>These theoretical insights drive practical improvements in diverse applications: hate speech detection in social networks, wireless resource allocation, recommendation systems, and point cloud classification for autonomous systems. The stability guarantees are particularly valuable for safety-critical applications.</p>
+    <h3>Representative publications</h3>
+    <ul>
+      <li>A. Parada-Mayorga, L. Agorio, A. Ribeiro, and J. Bazerque, &ldquo;Convolutional Filtering with RKHS Algebras,&rdquo; <em>IEEE TSP</em>, 2024.</li>
+      <li>H. Kumar*, A. Parada-Mayorga*, and A. Ribeiro, &ldquo;Lie Group Algebra Convolutional Filters,&rdquo; <em>IEEE TSP</em>, 2024.</li>
+      <li>A. Parada-Mayorga, L. Butler and A. Ribeiro, &ldquo;Convolutional Filtering and Neural Networks with Non Commutative Algebras,&rdquo; <em>IEEE TSP</em>, 2023.</li>
+      <li>L. Butler*, A. Parada-Mayorga*, and A. Ribeiro, &ldquo;Convolutional Learning on Multigraphs,&rdquo; <em>IEEE TSP</em>, 2023.</li>
+      <li>A. Parada-Mayorga and A. Ribeiro, &ldquo;Algebraic Neural Networks: Stability to Deformations,&rdquo; <em>IEEE TSP</em>, 2021.</li>
+    </ul>
+
+    <h2>III. Optimal Sampling &amp; Reconstruction on Graphs</h2>
+    <p class="core-q"><strong>Core question:</strong> Where should we place sensors on a network to capture the maximum information with minimum resources?</p>
+    <p>Sampling theory is foundational in signal processing, but traditional results assume regular grids. My doctoral research developed methods on sampling theory for signals on arbitrary graphs.</p>
+    <h3>Key contributions</h3>
+    <p class="contrib"><strong>Blue-Noise Graph Sampling</strong> (<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8736327">IEEE TSIPN 2019</a> <a href="https://udspace.udel.edu/handle/19716/25052">PhD Thesis</a>): Adapted blue-noise sampling&mdash;a technique from image processing that distributes samples uniformly while maintaining randomness&mdash;to graph domains. This provides sampling patterns that are both optimal for reconstruction and robust to graph irregularities.</p>
+    <p class="contrib"><strong>Optimal Sampling Sets in Structured Graphs</strong> (IEEE DSW 2019): Characterized optimal sampling sets for special graph families (cographs), providing closed-form solutions that guide sensor placement in hierarchical and modular networks.</p>
+    <p class="contrib"><strong>Spectral Resolution in Compressive Imaging</strong> (<a href="https://ieeexplore.ieee.org/abstract/document/8613904">IEEE TCI 2019</a>): Extended sampling theory to spectral imaging systems, establishing fundamental limits on resolution and developing practical reconstruction algorithms.</p>
+    <h3>Applications</h3>
+    <p>This work has direct applications in wireless sensor networks, environmental monitoring, medical imaging, and infrastructure monitoring. The blue-noise approach is particularly valuable when sensors must be distributed across irregular network topologies while maintaining statistical properties needed for reconstruction guarantees.</p>
+    <h3>Representative publications</h3>
+    <ul>
+      <li>A. Parada-Mayorga, D. Lau, J.H. Giraldo and G.R. Arce, &ldquo;Blue-Noise Sampling on Graphs,&rdquo; <em>IEEE TSIPN</em>, 2019.</li>
+      <li>D.L. Lau, G.R. Arce, A. Parada-Mayorga, et al., &ldquo;Blue-Noise Sampling of Graph and Multigraph Signals,&rdquo; <em>IEEE Signal Processing Magazine</em>, 2020.</li>
+      <li>E. Salazar, A. Parada-Mayorga and G.R. Arce, &ldquo;Spectral Zooming and Resolution Limits,&rdquo; <em>IEEE TCI</em>, 2019.</li>
+    </ul>
+
+    <h2>IV. Early Work: Compressive Spectral Imaging</h2>
+    <p class="core-q"><strong>Core question:</strong> How can we design optical systems that efficiently capture high-dimensional spectral information using compressed measurements?</p>
+    <p>During my MS and early PhD work, I developed optimization methods for coded aperture design in compressive spectral imaging systems. This involved designing physical masks that modulate light to enable reconstruction of 3D spectral data cubes from 2D measurements.</p>
+    <h3>Key contributions</h3>
+    <p class="contrib"><strong>Coherence-Based Coded Aperture Design</strong> (<a href="https://ieeexplore.ieee.org/abstract/document/7895113">IEEE TCI 2017</a>): Formulated coded aperture design as a coherence minimization problem, enabling more accurate reconstruction from fewer measurements.</p>
+    <p class="contrib"><strong>Spectral Super-Resolution</strong> (<a href="https://ieeexplore.ieee.org/abstract/document/7574366">IEEE TCI 2016</a>): Developed methods to recover spectral details beyond the nominal resolution of imaging systems through careful aperture design and reconstruction algorithms.</p>
+    <p>This work represents the foundation of my interest in sampling, reconstruction, and the interplay between physical system design and mathematical signal processing&mdash;themes that continue in my current research on graph sampling and network analysis.</p>
+    <h3>Representative publications</h3>
+    <ul>
+      <li>A. Parada-Mayorga and G.R. Arce, &ldquo;Colored Coded Aperture Design in Compressive Spectral Imaging via Minimum Coherence,&rdquo; <em>IEEE TCI</em>, 2017.</li>
+      <li>A. Parada-Mayorga and G.R. Arce, &ldquo;Spectral Super-Resolution in Colored Coded Aperture Spectral Imaging,&rdquo; <em>IEEE TCI</em>, 2016.</li>
+    </ul>
+
+    <h2>Ongoing Directions &amp; Future Work</h2>
+    <p>My current research continues to explore deeper connections between algebra, geometry, and learning. This continues the core philosophy of my research: uncover universal mathematical structure, prove rigorous guarantees, and apply these insights to solve real-world problems in robust, explainable ways.</p>
+
+    <h2>Research Philosophy</h2>
+    <p>My work is guided by three principles:</p>
+    <ul class="principles">
+      <li><strong>Structure reveals insight:</strong> Similar problems across different domains often share fundamental algebraic structure. Identifying this structure leads to general solutions rather than domain-specific heuristics.</li>
+      <li><strong>Rigor enables reliability:</strong> Provable guarantees for stability, convergence, and optimality are essential for deploying learning systems in safety-critical applications.</li>
+      <li><strong>Theory drives practice:</strong> Deep mathematical understanding doesn&rsquo;t just explain existing methods&mdash;it reveals entirely new approaches that pure empiricism would never discover.</li>
+    </ul>
+    <p>For the full publication list, see <a href="../papers/">Publications</a>. For talks and presentations, see <a href="../talks/">Talks</a>.</p>
+
+    </main>
+    <footer class="site-footer">
+      &copy; Alejandro Parada-Mayorga &middot; Department of Electrical Engineering, University of Colorado Denver
+    </footer>
+  </div>
+</body>
+</html>
